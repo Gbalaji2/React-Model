@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ React FakeStore Cart App
 
 Basic "Add-To-Cart using Modal" project using React. It fetches product data from [FakeStoreAPI](https://fakestoreapi.com/) and lets users add/remove items from a cart via a modal popup.
@@ -28,3 +29,6 @@ add-to-cart-modal/
 - CSS (Flex, Grid, Modal)
 - JavaScript
 
+=======
+# React-Model
+>>>>>>> f9b25d6200c8778e0075080dd1160b390723c1fb
